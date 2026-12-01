@@ -1,0 +1,9 @@
+{
+  "DESIGN_NAME": "async_fifo",
+  "VERILOG_FILES": ["dir::../rtl/Top_Module.v"],
+  "VERILOG_INCLUDE_DIRS": ["dir::../rtl"],
+  "CLOCK_PORT": ["w_clk", "r_clk"],
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

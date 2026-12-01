@@ -1,0 +1,22 @@
+# simulation outputs
+*.vcd
+*.vvp
+*.out
+a.out*
+sim/
+# LibreLane run directories (large; keep only curated results under results/)
+librelane/runs/
+runs/
+# editor / OS
+.vscode/
+.DS_Store
+*.swp
+# LaTeX build artefacts
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
